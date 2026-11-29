@@ -8,3 +8,4 @@
 * [Using JamFinder](usingJamFinder.md)
 * [LED Modes](ledmodes.md)
 * [Connected Services](services.md)
+* [Android Application](app.md)
