@@ -1,3 +1,6 @@
+![Alt text](JamFinder%20Logo%20Small%20v00_01.jpg)
+
+
 **Using JamFinder**
 
 Once provisioned, the device will connect to your chosen Wi-Fi and will establish a connection with the cloud instance that provides connected services. See the section entitled 'Connected Services' for more details on these services. 
