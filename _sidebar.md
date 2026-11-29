@@ -7,3 +7,4 @@
 * [De Provisioning](deprovisioning.md)
 * [Using JamFinder](usingJamFinder.md)
 * [LED Modes](ledmodes.md)
+* [Connected Services](services.md)
