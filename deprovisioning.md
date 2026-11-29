@@ -1,3 +1,6 @@
+![Alt text](JamFinder%20Logo%20Small%20v00_01.jpg)
+
+
 Should you wish to move your JamFinder to another Wi-Fi network, it is necessary to deprovision the device. 
 
 ![Alt text](Images/Deprov1.jpg)
