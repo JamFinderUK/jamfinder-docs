@@ -1,3 +1,6 @@
+![Alt text](JamFinder%20Logo%20Small%20v00_01.jpg)
+
+
 Inside the box you will find;
 
 •	A JamFinder unit
