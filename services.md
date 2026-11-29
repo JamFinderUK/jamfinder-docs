@@ -10,3 +10,5 @@ We undertake to support JamFinder connectivity for 12 months from the date of sa
 | First 12 months | £0 |
 | Second 12 months | £4\* |
 
+*2027 Economic Conditions, Subject to escalation
+
