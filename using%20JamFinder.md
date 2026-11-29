@@ -1,6 +1,6 @@
 **Using JamFinder**
 
-Once provisioned, the device will connect to your chosen Wi-Fi and will establish a connection with the cloud instance that provides connected services. See heading 12 for more details on these services. 
+Once provisioned, the device will connect to your chosen Wi-Fi and will establish a connection with the cloud instance that provides connected services. See the section entitled 'Connected Services' for more details on these services. 
 
 JamFinder will then start to measure the signal strength at the 125kHz and 433MHz bands. Should signals be identified for long enough, at high enough power, JamFinder will set an alarm condition that produces;
 
