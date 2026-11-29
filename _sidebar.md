@@ -9,3 +9,4 @@
 * [LED Modes](ledmodes.md)
 * [Connected Services](services.md)
 * [Android Application](app.md)
+* [Firmware Update](fwup.md)
