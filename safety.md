@@ -1,3 +1,6 @@
+![Alt text](JamFinder%20Logo%20Small%20v00_01.jpg)
+
+
 JamFinder has been designed to be a safe product to use. A number of safety features distinguish it from typical USB devices;
 
 JamFinder includes;
