@@ -5,7 +5,7 @@
 * [Installation](installation.md)
 * [Provisioning](provisioning.md)
 * [De Provisioning.md](deprovisioning.md)
-* [Using JamFinder](using%20JamFinder.md)
+* [Using JamFinder](usingJamFinder.md)
 * [Quick Start](quickstart.md)
 * [Installation & Mounting](mounting.md)
 * [Alerts & App Setup](alerts.md)
