@@ -1,3 +1,6 @@
+![Alt text](JamFinder%20Logo%20Small%20v00_01.jpg)
+
+
 **Placement**
 
 JamFinder should not be placed next to typical domestic electrical appliances as these appliances emit Radio Frequency noise, this noise can cause false alarms or desensitise JamFinder. 
