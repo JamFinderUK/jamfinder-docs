@@ -4,7 +4,7 @@
 * [Box Contents](boxcontents.md)
 * [Installation](installation.md)
 * [Provisioning](provisioning.md)
-* [De Provisioning.md](deprovisioning.md)
+* [De Provisioning](deprovisioning.md)
 * [Using JamFinder](usingJamFinder.md)
 * [Quick Start](quickstart.md)
 * [Installation & Mounting](mounting.md)
