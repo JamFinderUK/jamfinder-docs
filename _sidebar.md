@@ -2,6 +2,7 @@
 * [Warnings and Cautions](warnings.md)
 * [Safety](safety.md)
 * [Box Contents](boxcontents.md)
+* [Installation](installation.md)
 * [Quick Start](quickstart.md)
 * [Installation & Mounting](mounting.md)
 * [Alerts & App Setup](alerts.md)
