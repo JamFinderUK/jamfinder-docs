@@ -10,3 +10,5 @@
 * [Connected Services](services.md)
 * [Android Application](app.md)
 * [Firmware Update](fwup.md)
+* [Privacy Policy](privacy.md)
+* [Terms of Service](terms.md)
