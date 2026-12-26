@@ -3,12 +3,12 @@
 **Last Updated:** 26 December 2026
 
 ## 1. About Us & Acceptance of Terms
-These Terms of Use ("Terms") govern your purchase and use of the JamFinder USB RF security detection hardware ("Device"), embedded firmware, ThingsBoard Cloud portal (`devices.jamfinder.co.uk`), and associated SMS/voice alert services (collectively, the "Service") provided by **JamFinder Ltd** ("we", "us", "our"), a company registered in England and Wales (Company No. `17512445`), with our registered office at `Unit 2 Villiers Court 40 Upper Mulgrave Road, Cheam, Sutton, England, SM2 7AJ`.
+These Terms of Use ("Terms") govern your purchase and use of the JamFinder USB RF security detection hardware ("Device"), embedded firmware, ThingsBoard Cloud portal (devices.jamfinder.co.uk), and associated SMS/voice alert services (collectively, the "Service") provided by **JamFinder Ltd** ("we", "us", "our"), a company registered in England and Wales (Company No. 17512445), with our registered office at Unit 2 Villiers Court 40 Upper Mulgrave Road, Cheam, Sutton, England, SM2 7AJ.
 
 By purchasing a Device, creating an account on the portal, or powering on and connecting a Device, you agree to be bound by these Terms and our **Privacy Notice**.
 
 * **Support & Legal Notices:** [support@jamfinder.co.uk](mailto:support@jamfinder.co.uk)
-* **Registered Office:** `Unit 2 Villiers Court 40 Upper Mulgrave Road, Cheam, Sutton, England, SM2 7AJ`
+* **Registered Office:** Unit 2 Villiers Court 40 Upper Mulgrave Road, Cheam, Sutton, England, SM2 7AJ
 
 ---
 
