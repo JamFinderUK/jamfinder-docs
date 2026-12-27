@@ -12,3 +12,4 @@
 * [Firmware Update](fwup.md)
 * [Privacy Policy](privacy.md)
 * [Terms of Use](terms.md)
+* [Vulnerability Disclosure Policy](vdp.md)
