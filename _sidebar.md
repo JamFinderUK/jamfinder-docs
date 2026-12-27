@@ -13,3 +13,4 @@
 * [Privacy Policy](privacy.md)
 * [Terms of Use](terms.md)
 * [Vulnerability Disclosure Policy](vdp.md)
+* [PSTI Statement of Compliance](PSTISoC.md)
