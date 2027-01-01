@@ -10,6 +10,7 @@
 * [Connected Services](services.md)
 * [Android Application](app.md)
 * [Firmware Update](fwup.md)
+* [Declaration of Conformity](dofc.md)
 * [Privacy Policy](privacy.md)
 * [Terms of Use](terms.md)
 * [Vulnerability Disclosure Policy](vdp.md)
